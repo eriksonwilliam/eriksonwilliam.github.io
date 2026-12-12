@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erikson Souza — Tech Lead / Solution Architect</title>
+<meta name="description" content="Portfólio de Erikson Souza: Tech Lead / Solution Architect, backend para pagamentos e crédito. Goiânia, remoto.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9da7b3;--accent:#58a6ff;--accent2:#3fb950}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+main{max-width:880px;margin:0 auto;padding:64px 24px 48px}
+.eyebrow{color:var(--accent2);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:2.6rem;line-height:1.15;margin:.3em 0 .2em}
+.role{font-size:1.25rem;color:var(--muted);margin:0 0 8px}
+.place{color:var(--muted)}
+.links{margin:24px 0 8px;display:flex;gap:12px;flex-wrap:wrap}
+.links a{color:var(--text);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:8px 16px;background:var(--card)}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+h2{margin:48px 0 16px;font-size:1.4rem;border-bottom:1px solid var(--line);padding-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:600;color:var(--accent2);border:1px solid var(--accent2);border-radius:999px;padding:1px 8px;margin-bottom:8px}
+ul.exp{list-style:none;padding:0;margin:0}
+ul.exp li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.exp strong{color:var(--text)}
+ul.exp span{color:var(--muted)}
+footer{margin-top:56px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Portfólio</p>
+<h1>Erikson Souza</h1>
+<p class="role">Tech Lead / Solution Architect — backend para pagamentos e crédito</p>
+<p class="place">Goiânia · remoto</p>
+<p>Projeto e lidero sistemas backend em domínios financeiros — pagamentos, Pix e crédito — com foco em arquitetura verificável por testes, contenção de risco e evidência reproduzível. Abaixo, provas públicas e reproduzíveis desse trabalho.</p>
+<nav class="links">
+<a href="https://github.com/eriksonwilliam">GitHub</a>
+<a href="https://www.linkedin.com/in/eriksonwilliam">LinkedIn</a>
+</nav>
+
+<h2>Provas públicas</h2>
+<div class="grid">
+<article class="card"><span class="tag">v1.0</span><h3><a href="https://github.com/eriksonwilliam/revolving-credit-modulith">revolving-credit-modulith</a></h3><p>Monólito modular de crédito rotativo em Java, Spring Boot e Spring Modulith, com DDD, eventos de domínio e arquitetura verificada por testes.</p></article>
+<article class="card"><h3><a href="https://github.com/eriksonwilliam/go-wallet-pix">go-wallet-pix</a></h3><p>Carteira digital com Pix simulado em Go: valores em centavos, extrato, idempotência e cobertura de testes de 100%.</p></article>
+<article class="card"><h3><a href="https://github.com/eriksonwilliam/fastapi-rag">fastapi-rag</a></h3><p>Serviço de referência de RAG em Python/FastAPI, com embeddings e LLMs substituíveis e avaliação de recuperação reproduzível em português e inglês.</p></article>
+<article class="card"><h3><a href="https://github.com/eriksonwilliam/event-driven-orders">event-driven-orders</a></h3><p>Saga de pedidos orientada a eventos em Go, com adaptadores em processo e Kafka, commits explícitos de offset e testes de caminhos de falha.</p></article>
+<article class="card"><h3><a href="https://github.com/eriksonwilliam/framework-benchmarks">framework-benchmarks</a></h3><p>Benchmark reproduzível de startup, memória e throughput da mesma API em Spring Boot, Quarkus, Ktor e .NET, com metodologia documentada.</p></article>
+<article class="card"><span class="tag">em construção</span><h3><a href="https://github.com/eriksonwilliam/mcp-credit-server">mcp-credit-server</a></h3><p>Servidor MCP em Java para crédito fictício: ferramentas somente leitura e de simulação, sem movimentação real, com aprovação humana.</p></article>
+</div>
+
+<h2>Experiência</h2>
+<ul class="exp">
+<li><strong>Banco John Deere</strong> <span>— backend em contexto bancário e de crédito.</span></li>
+<li><strong>Vivo — Pix Automático</strong> <span>— pagamentos recorrentes via Pix.</span></li>
+<li><strong>Claro Pay</strong> <span>— pagamentos em escala de mais de 200 mil/hora.</span></li>
+<li><strong>Sidia / Samsung</strong> <span>— engenharia de software em produtos de grande alcance.</span></li>
+</ul>
+
+<footer>Portfólio estático, sem rastreamento. Código e evidências nos repositórios acima.</footer>
+</main>
+</body>
+</html>

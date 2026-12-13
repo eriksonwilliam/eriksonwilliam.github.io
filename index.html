@@ -34,10 +34,10 @@ footer{margin-top:56px;color:var(--muted);font-size:.9rem;border-top:1px solid v
 <nav class="links"><a href="https://github.com/eriksonwilliam">GitHub</a><a href="https://www.linkedin.com/in/eriksonwilliam">LinkedIn</a></nav>
 
 <h2>Caso central — crédito rotativo e agentes com contenção</h2>
-<article class="case"><span class="tag">v1.0</span><h3><a href="https://github.com/eriksonwilliam/revolving-credit-modulith">revolving-credit-modulith</a> + <a href="https://github.com/eriksonwilliam/mcp-credit-server">mcp-credit-server</a> <span class="muted">(em construção)</span></h3>
+<article class="case"><span class="tag">v1.0</span><h3><a href="https://github.com/eriksonwilliam/revolving-credit-modulith">revolving-credit-modulith</a> + <a href="https://github.com/eriksonwilliam/mcp-credit-server">mcp-credit-server</a> <span class="muted">— v1.0 nos dois</span></h3>
 <p><strong>Problema:</strong> como evoluir uma plataforma de crédito rotativo sem virar um monolito acoplado — e, depois, como expor esse domínio a um agente de IA sem dar a ele poder de movimentar dinheiro.</p>
 <p><strong>Decisão:</strong> monólito modular em Java, Spring Boot e Spring Modulith, com DDD, eventos de domínio e fronteiras de módulo verificadas por testes; release v1.0 publicada. Sobre essa base, um servidor MCP em Java expõe crédito fictício somente para leitura e simulação, com aprovação humana para qualquer ação sensível.</p>
-<p><strong>Por que importa:</strong> a mesma disciplina dos dois lados — fronteiras explícitas, comportamento provado por teste e contenção por padrão, seja entre módulos, seja entre agente e domínio.</p></article>
+<p><strong>Prova:</strong> 524 testes no Modulith e 818 no MCP, cobertura de 100% nos dois, releases v1.0 com notas e checksum verificável. <a href="https://github.com/eriksonwilliam/mcp-credit-server/releases/tag/v1.0.0">Release v1.0.0 do mcp-credit-server</a></p><p><strong>Por que importa:</strong> a mesma disciplina dos dois lados — fronteiras explícitas, comportamento provado por teste e contenção por padrão, seja entre módulos, seja entre agente e domínio.</p></article>
 
 <h2>Estudos de caso</h2>
 <article class="case"><h3><a href="https://github.com/eriksonwilliam/fastapi-rag">RAG com avaliação reproduzível</a></h3>

@@ -13,7 +13,7 @@ Página pública: https://eriksonwilliam.github.io/
 - [go-wallet-pix](https://github.com/eriksonwilliam/go-wallet-pix) — carteira com Pix simulado em Go
 - [fastapi-rag](https://github.com/eriksonwilliam/fastapi-rag) — RAG com avaliação reproduzível PT/EN
 - [event-driven-orders](https://github.com/eriksonwilliam/event-driven-orders) — saga orientada a eventos em Go/Kafka
-- [framework-benchmarks](https://github.com/eriksonwilliam/framework-benchmarks) — benchmark reproduzível Spring/Quarkus/Ktor/.NET
-- [mcp-credit-server](https://github.com/eriksonwilliam/mcp-credit-server) — servidor MCP de crédito fictício, em construção
+- [mcp-credit-server](https://github.com/eriksonwilliam/mcp-credit-server) — servidor MCP de crédito fictício (v1.0)
+- [fraud-guard-demo](https://github.com/eriksonwilliam/fraud-guard-demo) — antifraude explicável em Java 25/Spring Boot, revisão humana e contenção reversível (v1.0, 229 testes, cobertura de 100%)
 
 Página estática em HTML/CSS (`index.html`), publicada via GitHub Pages a partir da branch `main`. Sem rastreamento, sem dados de contato pessoais.
